@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JavaScript Events</title>
+  <style>
+    body {
+      text-align: center;
+      font-family: Arial;
+    }
+    h1 {
+      margin-top: 30px;
+    }
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 40px;
+      margin-top: 50px;
+    }
+    .box {
+      width: 250px;
+    }
+    button {
+      padding: 10px 20px;
+      background-color: red;
+      color: white;
+      border: none;
+      font-weight: bold;
+      box-shadow: 2px 2px 5px #888888;
+    }
+    input {
+      padding: 10px;
+      width: 150px;
+      font-size: 16px;
+      box-shadow: 2px 2px 5px #888888;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Javascript Events</h1>
+
+  <div class="container">
+    <div class="box">
+      <h2>OnMouseover:</h2>
+      <p>mouse over to change button background color</p>
+      <button id="mouseoverBtn">Mouse over</button>
+    </div>
+
+    <div class="box">
+      <h2>OnMouseout:</h2>
+      <p>mouse out to change button background color</p>
+      <button id="mouseoutBtn">Mouse Out</button>
+    </div>
+
+    <div class="box">
+      <h2>Onclick:</h2>
+      <p>Click to change button background color</p>
+      <button id="clickBtn">Onclickk</button>
+    </div>
+
+    <div class="box">
+      <h2>Ondblclick:</h2>
+      <p>Double Click to change button background color</p>
+      <button id="dblclickBtn">ondblclick</button>
+    </div>
+
+    <div class="box">
+      <h2>onfocus:</h2>
+      <p>Click to change Input background color</p>
+      <input type="text" id="focusInput">
+    </div>
+
+    <div class="box">
+      <h2>onblur:</h2>
+      <p>Change Lower case to upper case onblur Events</p>
+      <input type="text" id="blurInput">
+    </div>
+  </div>
+
+  <!-- Link to external JavaScript -->
+  <script src="data2.js"></script>
+</body>
+</html>
